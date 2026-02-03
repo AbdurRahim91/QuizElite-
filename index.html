@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizElite - Modern MCQ Test</title>
+    <meta name="description" content="A premium, interactive MCQ test platform for testing your knowledge.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="glass-background"></div>
+    
+    <main class="app-container">
+        <!-- Hero Section -->
+        <section id="hero" class="container active">
+            <div class="hero-content">
+                <div class="badge">Knowledge Challenge</div>
+                <h1>Test Your Skills with <span class="gradient-text">QuizElite</span></h1>
+                <p>Experience the most interactive and visually stunning MCQ platform. Ready to prove yourself?</p>
+                <button id="start-btn" class="primary-btn pulse-animation">Start Knowledge Test</button>
+            </div>
+            <div class="hero-decoration">
+                <div class="floating-shape shape-1"></div>
+                <div class="floating-shape shape-2"></div>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz" class="container">
+            <header class="quiz-header">
+                <div class="timer-container">
+                    <svg class="timer-svg" viewBox="0 0 100 100">
+                        <circle class="timer-bg" cx="50" cy="50" r="45"></circle>
+                        <circle id="timer-progress" class="timer-bar" cx="50" cy="50" r="45"></circle>
+                    </svg>
+                    <span id="timer-text">30</span>
+                </div>
+                <div class="progress-container">
+                    <div class="progress-info">
+                        <span>Question <span id="current-q">1</span> of <span id="total-q">10</span></span>
+                    </div>
+                    <div class="progress-bar-wrapper">
+                        <div id="progress-bar-fill" class="progress-fill"></div>
+                    </div>
+                </div>
+            </header>
+
+            <div id="question-container" class="question-box">
+                <h2 id="question-text">Loading question...</h2>
+                <div id="options-container" class="options-grid">
+                    <!-- Options populated by JS -->
+                </div>
+            </div>
+
+            <footer class="quiz-footer">
+                <button id="prev-btn" class="secondary-btn" disabled>Previous</button>
+                <div class="footer-shortcuts">
+                    <span class="shortcut-tip">Press 1-4 to select</span>
+                </div>
+                <button id="next-btn" class="primary-btn">Next</button>
+            </footer>
+        </section>
+
+        <!-- Results Section -->
+        <section id="results" class="container">
+            <div class="result-card">
+                <div id="result-animation" class="result-icon-container">
+                    <!-- Dynamic icon based on score -->
+                </div>
+                <h2>Test Completed!</h2>
+                <div class="score-display">
+                    <span id="final-score" class="score-number">0</span>
+                    <span class="score-label">Points Earned</span>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span id="correct-count" class="stat-value">0</span>
+                        <span class="stat-label">Correct</span>
+                    </div>
+                    <div class="stat-item">
+                        <span id="accuracy-percent" class="stat-value">0%</span>
+                        <span class="stat-label">Accuracy</span>
+                    </div>
+                </div>
+                <div class="result-actions">
+                    <button id="restart-btn" class="primary-btn">Try Again</button>
+                    <button id="home-btn" class="secondary-btn">Back Home</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
